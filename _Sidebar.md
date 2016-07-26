@@ -1,9 +1,9 @@
 [Home](https://github.com/dg297/wvm/wiki)
 
-Systems
+[Systems](https://github.com/dg297/wvm/wiki/Systems)
 
-Power
+[Power](https://github.com/dg297/wvm/wiki/Power)
 
-Accessing Particle Photon
+[Accessing Particle Photon](https://github.com/dg297/wvm/wiki/Accessing-Particle-Photon)
 
-Functions
+[Functions](https://github.com/dg297/wvm/wiki/Functions)
