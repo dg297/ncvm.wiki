@@ -1,7 +1,7 @@
 # Wireless Voltage Monitor 
 ## Overview:
 
-The objective of this project is to build a wireless voltage monitor (WVM). The WVM will allow a user to monitor the status of voltage for a circuit using any internet connected device. Furthermore, the detection of voltage is accomplished through anon-contact means.
+The objective of this project is to build a wireless voltage monitor (WVM). The WVM will allow a user to monitor the status of voltage for a circuit using any internet connected device. Furthermore, the detection of voltage is accomplished through a non-contact means.
 
 ### The WVM will encompass the following characteristics:
 **Easy to deploy:**
