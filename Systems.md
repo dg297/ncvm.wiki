@@ -9,6 +9,8 @@ Detect A.C. voltage inside of an insulated conductor using a non-contact method.
 * Accuracy of detection.
 * Provide a stable digital input for system B
 
+![Detection Circuit](https://github.com/dg297/ncvm/blob/master/wvmCircuit.jpg)
+
 ## System B: Microcontroller
 System B includes all aspects of receiving a digital signal from system A, and sending data to system C.
 
